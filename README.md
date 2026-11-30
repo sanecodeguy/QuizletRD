@@ -8,6 +8,24 @@
 
 [Figma design file](https://www.figma.com/design/MdWc5sjU8nGAMpoPSPndQ8/Quizlet-iOS-%C2%B7-HCI-study-prototype?t=wxeMIMGSMSvrKafl-0)
 
+## Screens
+
+| Home | Search |
+|:---:|:---:|
+| ![Home screen](screenshots/home.png) | ![Search screen](screenshots/search.png) |
+
+| Set details | Flashcards |
+|:---:|:---:|
+| ![Set details screen](screenshots/set-details.png) | ![Flashcards screen](screenshots/flashcards.png) |
+
+| Learn | Library |
+|:---:|:---:|
+| ![Learn screen](screenshots/learn.png) | ![Library screen](screenshots/library.png) |
+
+| Create | Account |
+|:---:|:---:|
+| ![Create screen](screenshots/create.png) | ![Account screen](screenshots/account.png) |
+
 ## Contributor
 
 [eepyzoop](https://github.com/eepyzoop)
